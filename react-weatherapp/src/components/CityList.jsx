@@ -1,5 +1,6 @@
 import {weatherData} from "./CityForecast"
 
+//buttons
 const CityList = ({onSelectCity}) => {
     const cities = Object.keys(weatherData);
     return (

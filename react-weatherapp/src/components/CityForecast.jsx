@@ -1,9 +1,9 @@
 const CityForecast = (props) => {
+    //If no city selected on start , then return the message "select a city"
     if(!props.city) {
         return <p>Select a city</p>;
     }
     const forecast = weatherData[props.city];
-    
     return (
     <>
     <h1>{props.city}</h1>
@@ -13,7 +13,7 @@ const CityForecast = (props) => {
     ) 
 }
 
-/*hard-coded cities*/
+//hard-coded cities
 
 export const weatherData = {
  NewYork: {
